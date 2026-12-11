@@ -6,7 +6,6 @@ I make small Windows apps that do one thing well: fast, offline, no accounts, no
 | | |
 |---|---|
 | [Hum](https://github.com/aywalh/Hum) | Know every song your PC is playing |
-| [snapify](https://github.com/aywalh/snapify) | Snip, record and rewind your screen |
 | [3301-yup](https://github.com/aywalh/3301-yup) | Fast file archiver (.yup, zip, 7z, rar, tar) |
 | [padmimic](https://github.com/aywalh/padmimic) | Map controllers, keyboards and mice with live previews |
 | [ds5bridge](https://github.com/aywalh/ds5bridge) | Use a PS5 DualSense as an Xbox controller |
